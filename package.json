@@ -1,0 +1,21 @@
+{
+  "name": "metadata-trojan-checker",
+  "version": "0.1.0",
+  "description": "Defensive static checker for suspicious metadata and embedded content in PDF and Office documents.",
+  "type": "module",
+  "bin": {
+    "meta-horse": "./src/cli.js"
+  },
+  "scripts": {
+    "scan": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.7.2",
+    "jszip": "^3.10.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

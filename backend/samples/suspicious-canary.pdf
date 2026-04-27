@@ -1,0 +1,13 @@
+%PDF-1.7
+1 0 obj
+<<
+  /Title (Suspicious Canary)
+  /Author (Training Lab)
+  /OpenAction 2 0 R
+  /JavaScript 3 0 R
+  /EmbeddedFile 4 0 R
+  /URI (https://example.invalid/canary)
+>>
+endobj
+xref
+%%EOF
